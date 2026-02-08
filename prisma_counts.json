@@ -1,0 +1,23 @@
+{
+  "identification": {
+    "openalex_records": 540,
+    "arxiv_records": 400,
+    "seed_papers": 12,
+    "total_records": 952
+  },
+  "screening": {
+    "duplicates_removed": 110,
+    "records_screened": 842,
+    "records_excluded": 380
+  },
+  "eligibility": {
+    "full_text_assessed": 462,
+    "excluded_after_full_text": 382
+  },
+  "included": {
+    "studies_in_review": 80,
+    "seed_papers_included": 5,
+    "pdfs_downloaded": 79
+  },
+  "timestamp": "2026-02-07T15:53:51.485782"
+}
